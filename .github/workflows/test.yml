@@ -40,9 +40,9 @@ jobs:
       - name: Create database table
         run: npm run db:setup
         env:
-          DATABASE_URL: postgresql://postgres:postgres@localhost:5433/ecommerce_test
+          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/ecommerce_test
 
       - name: Run tests
         run: npm test
         env:
-          DATABASE_URL: postgresql://postgres:postgres@localhost:5433/ecommerce_test
+          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/ecommerce_test
